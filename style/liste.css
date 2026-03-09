@@ -1,0 +1,122 @@
+/* ======== PAGE LISTE ======== */
+
+.card-table {
+    max-width: 1000px;
+}
+
+/* Barre utilisateur */
+.user-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.user-name {
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+/* Badge rôle */
+.badge-role {
+    padding: 4px 8px;
+    border-radius: 20px;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.badge-role.admin {
+    background: #ffe5e5;
+    color: #b30000;
+}
+
+.badge-role.user {
+    background: #e6f0ff;
+    color: #2a5298;
+}
+
+/* Petit bouton */
+.btn-small {
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+/* Container tableau responsive */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Tableau moderne */
+.modern-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.modern-table thead {
+    background: #f5f7fa;
+}
+
+.modern-table th,
+.modern-table td {
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.modern-table th {
+    font-weight: 600;
+    color: #333;
+}
+
+.modern-table tbody tr {
+    border-top: 1px solid #eee;
+    transition: 0.2s;
+}
+
+.modern-table tbody tr:hover {
+    background: #f9fbff;
+}
+
+/* Cellule description */
+.description-cell {
+    max-width: 250px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.action {
+    font-size: 13px;
+    text-decoration: none;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+.action.edit {
+    background: #e6f0ff;
+    color: #2a5298;
+}
+
+.action.delete {
+    background: #ffe5e5;
+    color: #b30000;
+}
+
+.action.view {
+    background: #e6ffed;
+    color: #008a2e;
+}
+
+.action:hover {
+    opacity: 0.8;
+}

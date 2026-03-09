@@ -1,0 +1,361 @@
+/* Reset de base pour éviter tout débordement */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style global du body */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow-x: hidden;
+}
+
+/* Conteneur principal */
+.page-container {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    
+}
+
+/* Carte centrale */
+.card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 400px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Titre */
+.card-title {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Formulaire */
+.form {
+    width: 100%;
+}
+
+/* Groupe de champs */
+.form-group {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels */
+.form-group label {
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Inputs */
+.form-group input {
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Focus input */
+.form-group input:focus {
+    border-color: #2a5298;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(42,82,152,0.2);
+}
+
+/* Bouton principal */
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #2a5298;
+    color: white;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #1e3c72;
+}
+
+/* Messages */
+.alert {
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.alert.error {
+    background: #ffe5e5;
+    color: #b30000;
+}
+
+.alert.success {
+    background: #e6ffed;
+    color: #008a2e;
+}
+
+/* Footer du formulaire */
+.form-footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.form-footer a {
+    color: #2a5298;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Animation douce */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+
+
+
+/* ======== PAGE ARTICLES ======== */
+
+/* Filtre catégorie */
+.filter-form {
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.filter-form select {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+/* Tableau title cell */
+.title-cell {
+    max-width: 250px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+
+
+/* ======== ARTICLE DETAILS ======== */
+
+.article-meta {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.article-image {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.article-content {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Commentaires */
+.comments-section {
+    margin-bottom: 20px;
+}
+
+.comment-item {
+    background: #f5f7fa;
+    padding: 10px 12px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.comment-author {
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+.comment-date {
+    font-size: 12px;
+    color: #999;
+}
+
+/* Formulaire commentaire */
+.form-comment textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+    resize: vertical;
+}
+
+.form-comment button {
+    display: block;
+    padding: 8px 15px;
+    background: #2a5298;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-comment button:hover {
+    opacity: 0.85;
+}
+
+
+
+
+
+/* ======== AJOUT ARTICLE ======== */
+
+/* Alertes */
+.alert {
+    padding: 10px 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.alert-error {
+    background: #ffe5e5;
+    color: #b30000;
+}
+
+.alert-success {
+    background: #e6ffed;
+    color: #008a2e;
+}
+
+/* Checkbox */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Form général */
+.form input[type="text"],
+.form select,
+.form textarea,
+.form input[type="file"] {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.form button {
+    display: block;
+    padding: 8px 15px;
+    background: #2a5298;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form button:hover {
+    opacity: 0.85;
+}
+
+/* ======== MODIFIER ARTICLE ======== */
+
+.current-image {
+    margin-bottom: 10px;
+}
+
+.current-image img {
+    max-width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+
+
+
+
+
+/* ======== SUPPRIMER ARTICLE ======== */
+
+.btn-danger {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #b30000;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.btn-danger:hover {
+    opacity: 0.85;
+}
+
+
+.btn-gestion{
+    background-color: #2a9845;
+    border-radius: 8px;
+    text-decoration: none;
+    padding: 5px;
+    text-align: center;
+}
+
+.retour{
+    display: block;
+    background-color: #74da14;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 8px;
+    color: white;
+    padding: 1px;
+    margin-top: 5px;
+}

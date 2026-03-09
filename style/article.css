@@ -1,0 +1,21 @@
+
+
+.card-table{
+    max-width: 100%;
+}
+
+td{
+    margin: 0 10px;
+}
+
+td a, .btn-small{
+    text-decoration: none;
+}
+
+.delete{
+    color: red;
+}
+
+.view{
+    color: brown;
+}

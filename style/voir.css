@@ -1,0 +1,43 @@
+/* ======== PAGE DETAILS ======== */
+
+.card-view {
+    max-width: 600px;
+}
+
+/* Conteneur des détails */
+.details-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Bloc individuel */
+.detail-item {
+    background: #f9fbff;
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Label */
+.detail-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+/* Valeur */
+.detail-value {
+    font-size: 15px;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Description multi-ligne */
+.description-block {
+    white-space: normal;
+    line-height: 1.5;
+}
